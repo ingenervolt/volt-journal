@@ -1,3 +1,10 @@
-/* 
- * Add your own CSS code for the WYSIWYG editor 
- */
+/* Стили визуального редактора Publii */
+body{font-family:"Onest",system-ui,sans-serif;font-size:1.0625rem;line-height:1.75}
+h1,h2,h3,h4{font-family:"Onest",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.2}
+a{color:#1f4fd8}
+blockquote{margin:1.6em 0;padding-left:1.2em;border-left:3px solid #1f4fd8}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+img{max-width:100%;height:auto;border-radius:10px}
+table{border-collapse:collapse}th,td{padding:.55rem .8rem;border-bottom:1px solid #dce1e7;text-align:left}
+.msg{padding:1rem 1.2rem;margin:1.5em 0;border:1px solid #dce1e7;border-left:4px solid #2563c9;border-radius:12px;font-family:"Onest",sans-serif;font-size:1rem}
+.msg--warn{border-left-color:#c2410c}.msg--tip{border-left-color:#2f9e55}
