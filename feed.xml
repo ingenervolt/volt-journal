@@ -3,7 +3,7 @@
     <title>Инженер Вольт</title>
     <link href="https://ingenervolt.github.io/volt-journal/feed.xml" rel="self" />
     <link href="https://ingenervolt.github.io/volt-journal" />
-    <updated>2026-12-10T13:49:27+02:00</updated>
+    <updated>2026-12-10T13:51:04+02:00</updated>
     <author>
         <name>Инженер Вольт</name>
     </author>
@@ -847,6 +847,7 @@
                 <![CDATA[
                     <p>Когда речь заходит об электрике, многие сразу думают о розетках, выключателях, освещении и электрощите. </p>
 <p>А слаботочные сети вспоминают, когда уже выполнена штукатурка, проложены напольные покрытия и покрашены стены. В этот момент выясняется, что для камеры наблюдения нет кабеля, точка Wi-Fi оказалась не там, где нужно, а домофон или телевизор приходится подключать обходными путями.</p>
+<figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/7/slabotochka-do-otdelki.png" alt="Схема слаботочных сетей в квартире до начала отделки" width="1536" height="1024" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-xs.png 300w ,https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-sm.png 480w ,https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-md.png 768w ,https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-lg.png 1024w"></figure>
 
                 ]]>
             </summary>
@@ -854,8 +855,8 @@
             <![CDATA[
                 <p>Когда речь заходит об электрике, многие сразу думают о розетках, выключателях, освещении и электрощите. </p>
 <p>А слаботочные сети вспоминают, когда уже выполнена штукатурка, проложены напольные покрытия и покрашены стены. В этот момент выясняется, что для камеры наблюдения нет кабеля, точка Wi-Fi оказалась не там, где нужно, а домофон или телевизор приходится подключать обходными путями.</p>
-
 <figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/7/slabotochka-do-otdelki.png" alt="Схема слаботочных сетей в квартире до начала отделки" width="1536" height="1024" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-xs.png 300w ,https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-sm.png 480w ,https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-md.png 768w ,https://ingenervolt.github.io/volt-journal/media/posts/7/responsive/slabotochka-do-otdelki-lg.png 1024w"></figure>
+
 <p>Проблема в том, что после отделки изменить расположение кабельных трасс значительно сложнее. Поэтому слаботочную инфраструктуру необходимо продумывать одновременно с силовой электрикой — ещё на этапе проектирования.</p>
 <p>Разберём, что стоит предусмотреть заранее.</p>
 <h2>1. Интернет и локальная сеть</h2>
