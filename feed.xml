@@ -3,7 +3,7 @@
     <title>Инженер Вольт</title>
     <link href="https://ingenervolt.github.io/volt-journal/feed.xml" rel="self" />
     <link href="https://ingenervolt.github.io/volt-journal" />
-    <updated>2026-12-23T08:45:30+02:00</updated>
+    <updated>2026-12-23T12:41:37+02:00</updated>
     <author>
         <name>Инженер Вольт</name>
     </author>
@@ -872,6 +872,8 @@
 <h2><strong>1. Анализ: что происходит физически</strong></h2>
 <h3><strong>Как устроено электроснабжение дома</strong></h3>
 <p>Подъезд питается от трёхфазной сети 400/230 В. Квартиры распределены по  трем фазам. Каждая квартира получает фазу и <strong>общий нулевой проводник (N)</strong>, который сходится в точке нейтрали (в звезде питающего трансформатора). В нормальном режиме нейтраль этой звезды связана с землёй на подстанции, и каждая фаза даёт 230 В относительно нуля.</p>
+<figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/8/obryv-nulya-normalnyj-rezhim.webp" alt="Схема трёхфазного питания трёх квартир с целым общим нулём, в каждой квартире 230В" width="1920" height="1080" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-normalnyj-rezhim-xs.webp 300w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-normalnyj-rezhim-sm.webp 480w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-normalnyj-rezhim-md.webp 768w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-normalnyj-rezhim-lg.webp 1024w"></figure>
+<p class="align-center"><em>Рис. 1. Нормальный режим: фазы и общий ноль в подъезде</em></p>
 <h3><strong>Что меняется при обрыве</strong></h3>
 <p>Нулевой проводник теряет связь с нейтралью трансформатора: отгорел контакт в этажном щитке, оборван провод на вводе, ослаб винт на шине N. Теперь нулём для квартир становится <strong>плавающим</strong>, и его потенциал зависит от нагрузки в каждой фазе.</p>
 <p>Упрощённо:</p>
@@ -883,6 +885,8 @@
 <p>В фазе, где нагрузки <strong>много</strong> (малое сопротивление), напряжение <strong>падает</strong>.</p>
 </li>
 </ul>
+<figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/8/obryv-nulya-v-podezde-perekos-faz.webp" alt="Схема обрыва общего нуля в подъезде: в одной квартире 364В, в другой 36В" width="1920" height="1080" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-v-podezde-perekos-faz-xs.webp 300w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-v-podezde-perekos-faz-sm.webp 480w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-v-podezde-perekos-faz-md.webp 768w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/obryv-nulya-v-podezde-perekos-faz-lg.webp 1024w"></figure>
+<p class="align-center"><em>Рис. 2. Обрыв нуля в подъезде и перекос напряжения</em></p>
 <h3><strong>Что получаем в розетке</strong></h3>
 <table style="width: 100%; height: 581.797px;" border="0" cellspacing="0" cellpadding="0">
 <tbody>
@@ -1041,7 +1045,9 @@
 <h2><strong>4. Решение: что спасёт технику</strong></h2>
 <h3><strong>Реле напряжения на вводе квартиры</strong></h3>
 <p>Это основной аппарат против обрыва нуля. Схема размещения:</p>
-<p>Ввод → Счётчик → Вводной автомат → УЗИП (со своей защитой) → Реле напряжения / контактор → Групповые линии</p>
+<p>Ввод → Счётчик → Вводной автомат → Реле напряжения / контактор → Групповые линии</p>
+<figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/8/rele-napryazheniya-v-kvartirnom-shchite.webp" alt="Место реле напряжения между вводным автоматом и УЗО и перечень того, от чего оно защищает" width="1920" height="1080" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/rele-napryazheniya-v-kvartirnom-shchite-xs.webp 300w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/rele-napryazheniya-v-kvartirnom-shchite-sm.webp 480w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/rele-napryazheniya-v-kvartirnom-shchite-md.webp 768w ,https://ingenervolt.github.io/volt-journal/media/posts/8/responsive/rele-napryazheniya-v-kvartirnom-shchite-lg.webp 1024w"></figure>
+<p class="align-center"><em>Рис. 3. Реле напряжения в квартирном щите</em></p>
 <p><strong>Требования к реле:</strong></p>
 <ul>
 <li>

@@ -30,7 +30,19 @@
 </url>
 <url>
 <loc>https://ingenervolt.github.io/volt-journal/obryv-nulya-v-podezde.html</loc>
-<lastmod>2026-11-22T11:40:35+02:00</lastmod>
+<lastmod>2026-12-23T12:41:37+02:00</lastmod>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/8/obryv-nulya-normalnyj-rezhim.webp</image:loc>
+<image:title><![CDATA[Схема трёхфазного питания трёх квартир с целым общим нулём, в каждой квартире 230В]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/8/obryv-nulya-v-podezde-perekos-faz.webp</image:loc>
+<image:title><![CDATA[Схема обрыва общего нуля в подъезде: в одной квартире 364В, в другой 36В]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/8/rele-napryazheniya-v-kvartirnom-shchite.webp</image:loc>
+<image:title><![CDATA[Место реле напряжения между вводным автоматом и УЗО и перечень того, от чего оно защищает]]></image:title>
+</image:image>
 </url>
 <url>
 <loc>https://ingenervolt.github.io/volt-journal/odno-uzo-na-ves-dom.html</loc>
