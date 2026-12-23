@@ -3,7 +3,7 @@
     <title>Инженер Вольт</title>
     <link href="https://ingenervolt.github.io/volt-journal/feed.xml" rel="self" />
     <link href="https://ingenervolt.github.io/volt-journal" />
-    <updated>2026-12-23T12:41:37+02:00</updated>
+    <updated>2026-12-23T12:44:16+02:00</updated>
     <author>
         <name>Инженер Вольт</name>
     </author>
@@ -675,7 +675,7 @@
 <p>Телевизор, компьютер, роутер, холодильник, микроволновка, стиральная машина и другие приборы имеют собственные токи утечки. По отдельности они могут быть совершенно безопасными, но вместе создают заметную суммарную нагрузку на УЗО.</p>
 <p>Добавьте к этому включение очередного прибора — и устройство может отключиться.</p>
 <figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/9/uzo-summa-utechek-do.webp" alt="Суммирование токов утечки за одним УЗО" width="1920" height="1080" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-do-xs.webp 300w ,https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-do-sm.webp 480w ,https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-do-md.webp 768w ,https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-do-lg.webp 1024w"></figure>
-<p class="align-center"><em>Рисунок 1. Одно УЗО на все приборы</em></p>
+<p class="align-center"><em>Рис. 1. Одно УЗО на все приборы</em></p>
 <p><strong>Признак:</strong> УЗО периодически срабатывает вечером, когда одновременно работает много техники. При отключении части приборов проблема исчезает.</p>
 <p>Решение здесь не в установке менее чувствительного УЗО, а в грамотном разделении групп.</p>
 <h2><strong>Причина 3. Ошибка с нулевым проводником</strong></h2>
@@ -817,7 +817,7 @@
 <p>Не стоит устанавливать одно УЗО на всю квартиру или дом. Разделите потребителей на несколько групп: розетки, освещение, влажные помещения, мощная бытовая техника.</p>
 <p>Тогда неисправность одной линии не оставит без электричества весь дом.</p>
 <figure class="post__image"><img loading="lazy"  src="https://ingenervolt.github.io/volt-journal/media/posts/9/uzo-summa-utechek-posle.webp" alt="Разделение нагрузок на два УЗО" width="1920" height="1080" sizes="(max-width: 760px) 100vw, 704px" srcset="https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-posle-xs.webp 300w ,https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-posle-sm.webp 480w ,https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-posle-md.webp 768w ,https://ingenervolt.github.io/volt-journal/media/posts/9/responsive/uzo-summa-utechek-posle-lg.webp 1024w"></figure>
-<p class="align-center"><em>Рисунок 2. Два УЗО</em></p>
+<p class="align-center"><em>Рис. 2. Два УЗО</em></p>
 <p><strong>Контролируйте суммарную утечку.</strong></p>
 <p>При проектировании старайтесь удерживать ожидаемый ток утечки группы в пределах 1/3 от IΔn. Это позволит сохранить запас для нормальной работы защиты.</p>
 <p><strong>Правильно выбирайте тип УЗО.</strong></p>
