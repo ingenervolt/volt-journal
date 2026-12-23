@@ -61,7 +61,15 @@
 </url>
 <url>
 <loc>https://ingenervolt.github.io/volt-journal/pochemu-vybivaet-uzo.html</loc>
-<lastmod>2026-12-10T14:50:29+02:00</lastmod>
+<lastmod>2026-12-23T08:45:30+02:00</lastmod>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/9/uzo-summa-utechek-do.webp</image:loc>
+<image:title><![CDATA[Суммирование токов утечки за одним УЗО]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/9/uzo-summa-utechek-posle.webp</image:loc>
+<image:title><![CDATA[Разделение нагрузок на два УЗО]]></image:title>
+</image:image>
 </url>
 <url>
 <loc>https://ingenervolt.github.io/volt-journal/slabotochka-do-otdelki.html</loc>
