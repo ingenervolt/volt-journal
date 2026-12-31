@@ -23,10 +23,11 @@
                    "Электрощиты",
                    "Электрическая защита",
                    "УЗО",
-                   "Схема электрощита"
+                   "Схема электрощита",
+                   "Дифавтомат"
             ],
             "date_published": "2026-12-31T16:04:51+02:00",
-            "date_modified": "2026-12-31T16:17:24+02:00"
+            "date_modified": "2026-12-31T16:21:59+02:00"
         },
         {
             "id": "https://ingenervolt.github.io/volt-journal/shema-elektroshchita-sovremennogo-garazha.html",
