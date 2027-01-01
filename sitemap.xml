@@ -72,6 +72,30 @@
 <loc>https://ingenervolt.github.io/volt-journal/page/2/</loc>
 </url>
 <url>
+<loc>https://ingenervolt.github.io/volt-journal/pochemu-vybivaet-avtomat-ili-uzo.html</loc>
+<lastmod>2027-01-01T12:21:17+02:00</lastmod>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/16/01-tri-apparata.webp</image:loc>
+<image:title><![CDATA[Какой электрический аппарат от чего защищает]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/16/02-algoritm.webp</image:loc>
+<image:title><![CDATA[Порядок действий после отключения электрического аппарата защиты]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/16/03-peregruzka-kz.webp</image:loc>
+<image:title><![CDATA[Перегрузка и короткое замыкание]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/16/04-utechka.webp</image:loc>
+<image:title><![CDATA[Путь тока утечки]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ingenervolt.github.io/volt-journal/media/posts/16/05-nuli.webp</image:loc>
+<image:title><![CDATA[Нули после УЗО, правильно и с ошибкой]]></image:title>
+</image:image>
+</url>
+<url>
 <loc>https://ingenervolt.github.io/volt-journal/pochemu-vybivaet-uzo.html</loc>
 <lastmod>2026-12-23T12:44:16+02:00</lastmod>
 <image:image>
@@ -125,7 +149,7 @@
 </url>
 <url>
 <loc>https://ingenervolt.github.io/volt-journal/uzo-ili-difavtomat.html</loc>
-<lastmod>2026-12-31T16:24:18+02:00</lastmod>
+<lastmod>2027-01-01T12:21:45+02:00</lastmod>
 <image:image>
 <image:loc>https://ingenervolt.github.io/volt-journal/media/posts/15/uzo-ili-difavtomat.webp</image:loc>
 <image:title><![CDATA[Две архитектуры электрощита]]></image:title>
